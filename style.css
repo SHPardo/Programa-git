@@ -1,0 +1,251 @@
+/* --- ESTILOS GENERALES Y FUENTE ROBOTO --- */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa; 
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+header {
+    background-color: #20639b; 
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    font-weight: 500;
+}
+
+main {
+    padding: 30px;
+}
+
+section.step {
+    margin-bottom: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+section.step:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+h2 {
+    color: #20639b;
+    margin-top: 0;
+    font-size: 1.8em;
+    font-weight: 400;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- ESTILOS PARA LA LISTA DE SERVICIOS --- */
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 10px;
+    padding: 25px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-color: #20639b;
+}
+
+.service-card h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #495057;
+    font-size: 1.3em;
+    font-weight: 500;
+}
+
+.service-card p {
+    color: #6c757d;
+    line-height: 1.6;
+}
+
+.service-card .price {
+    font-weight: bold;
+    color: #28a745;
+    font-size: 1.2em;
+}
+
+/* --- ESTILOS PARA FECHA Y HORA --- */
+.datetime-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.calendar-container, .slots-container {
+    flex: 1;
+    min-width: 280px;
+}
+
+input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.slots-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    gap: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+    border: 1px solid #e9ecef;
+    border-radius: 5px;
+}
+
+.slot-button {
+    padding: 12px 10px;
+    border: 1px solid #20639b;
+    background-color: #ffffff;
+    color: #20639b;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.slot-button:hover {
+    background-color: #e7f1ff;
+}
+
+.slot-button.selected {
+    background-color: #20639b;
+    color: white;
+    font-weight: bold;
+}
+
+/* --- ESTILOS PARA EL FORMULARIO --- */
+.summary {
+    background-color: #e7f1ff;
+    border-left: 5px solid #20639b;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+/* --- BOTONES --- */
+.nav-button, .submit-button {
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.nav-button {
+    background-color: #6c757d;
+    color: white;
+}
+
+.nav-button:hover {
+    background-color: #5a6268;
+}
+
+.submit-button {
+    background-color: #28a745;
+    color: white;
+}
+
+.submit-button:hover {
+    background-color: #218838;
+}
+
+/* --- CONFIRMACIÓN Y OTROS --- */
+.confirmation-view {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.confirmation-view h2 {
+    color: #28a745;
+}
+
+.skeleton-loader {
+    height: 150px;
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e9ecef;
+    color: #6c757d;
+    font-size: 0.9em;
+}
